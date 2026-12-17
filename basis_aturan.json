@@ -1,0 +1,98 @@
+{
+  "kondisi": {
+    "K01": "Laptop Pelajar",
+    "K02": "Laptop Pekerja Kantor",
+    "K03": "Laptop Pekerja Lapangan",
+    "K04": "Laptop Konten Kreator",
+    "K05": "Laptop Editor",
+    "K06": "Laptop Gaming",
+    "K07": "Budget di bawah Rp 6.000.000",
+    "K08": "Budget Rp 6.000.000 - Rp 10.000.000",
+    "K09": "Budget Rp 10.000.000 - Rp 15.000.000",
+    "K10": "Budget di atas Rp 15.000.000"
+  },
+  "profil_teknis": {
+    "M1": "Kebutuhan Komputasi Dasar & Belajar",
+    "M2": "Kebutuhan Produktivitas & Multitasking Kantor",
+    "M3": "Kebutuhan Portabilitas & Baterai Tahan Lama",
+    "M4": "Kebutuhan Kreasi Visual & Akurasi Warna",
+    "M5": "Kebutuhan Rendering & Pengolahan Media Berat",
+    "M6": "Kebutuhan Grafis Diskrit & Performa Tinggi"
+  },
+  "solusi": {
+    "S1": {
+      "kelas": "Kelas Entry-Level",
+      "spesifikasi": "CPU Intel Celeron N-Series / Core i3 / AMD Ryzen 3, RAM 8 GB, SSD 256-512 GB, GPU terintegrasi",
+      "rekomendasi": [
+        "ASUS VivoBook A416MA (Intel N4020, RAM 8 GB, SSD 512 GB) - kisaran Rp 5,7 juta",
+        "ASUS Vivobook Go 14 E410KA / E1404FA (Intel N4500 / Ryzen 3 7320U, RAM 8 GB, SSD 256-512 GB) - kisaran Rp 5,3 - 6,2 juta",
+        "Lenovo IdeaPad Slim 15IJL7 (Intel N4500, RAM 16 GB, SSD 256 GB) - kisaran Rp 4,1 - 5,5 juta"
+      ]
+    },
+    "S2": {
+      "kelas": "Kelas Kantor & Pelajar Menengah",
+      "spesifikasi": "CPU Intel Core i3/i5 Gen-13 / AMD Ryzen 5/7 seri U, RAM 8-16 GB, SSD 512 GB NVMe",
+      "rekomendasi": [
+        "Acer Aspire Lite 14 AL14-53M (Core i3-1315U, RAM 8 GB, SSD 512 GB) - kisaran Rp 8,9 juta",
+        "ASUS Vivobook Go 14 E1404FA (Ryzen 5 7520U, RAM 8 GB LPDDR5, SSD 512 GB) - kisaran Rp 7,7 - 9,9 juta",
+        "MSI Modern 14 (Core i3-1315U, RAM 8 GB, SSD 512 GB) - kisaran Rp 8,8 juta",
+        "Axioo Hype 7 AMD X7 (Ryzen 7 5825U, RAM 8-16 GB, SSD 512 GB) - kisaran Rp 6,9 juta"
+      ]
+    },
+    "S3": {
+      "kelas": "Kelas Ultrabook / Mobilitas Tinggi",
+      "spesifikasi": "CPU hemat daya / seri H bodi tipis, RAM 16 GB, SSD 512 GB, bobot ringan (< 1,4 kg)",
+      "rekomendasi": [
+        "ASUS Vivobook S14 S3407VA (Intel Core 5 210H, RAM 16 GB, SSD 512 GB) - kisaran Rp 15 juta",
+        "Infinix XBOOK B14 (Ryzen 5 7535HS / Ryzen 7 7735HS, RAM 16 GB DDR5, bobot 1,18 kg) - kisaran Rp 7 - 12 juta"
+      ]
+    },
+    "S4": {
+      "kelas": "Kelas Kreator Konten",
+      "spesifikasi": "CPU multi-core (Ryzen 7 / Core i7), RAM 16 GB, SSD 512 GB, layar OLED / 100% sRGB",
+      "rekomendasi": [
+        "ASUS Vivobook M1502XA (Ryzen 7 7840HS, RAM 16 GB, SSD 512 GB) - kisaran Rp 14,99 juta",
+        "ASUS Vivobook S15 OLED (Layar 15,6 inci OLED akurasi warna tinggi) - kisaran Rp 14 - 15 juta",
+        "TECNO MegaBook T1 / Advan Workplus Heritage (Ryzen 5 6600H/7535HS, RAM 16 GB, 100% sRGB) - kisaran Rp 6,8 - 10 juta"
+      ]
+    },
+    "S5": {
+      "kelas": "Kelas Gaming Entry-Mid & Editing Menengah",
+      "spesifikasi": "CPU seri H/HX, RAM 16 GB, SSD 512 GB, GPU diskrit NVIDIA RTX 3050 / RTX 4050, layar 144Hz",
+      "rekomendasi": [
+        "Lenovo LOQ Gaming 15 (Core i5-13420H / i5-13450HX, RAM 12-16 GB, RTX 3050/4050) - kisaran Rp 11,3 - 13,2 juta",
+        "MSI Thin 15 B13UC (Core i5 Gen-13, RAM 16 GB, SSD 512 GB, RTX 3050/4050) - kisaran Rp 11 - 15 juta",
+        "ASUS Gaming V16 V3607VJ (Intel Core 5, RAM 16 GB, SSD 512 GB, RTX 3050/4050) - kisaran Rp 14 - 15 juta"
+      ]
+    },
+    "S6": {
+      "kelas": "Kelas Gaming Berat & Workstation Editor",
+      "spesifikasi": "CPU Core i7 / Ryzen 7 seri H/HX, RAM 16-32 GB, SSD 512 GB - 1 TB NVMe, GPU RTX 4050/4060/5060",
+      "rekomendasi": [
+        "Lenovo LOQ 15IRX9 (Core i7-13645HX / i7-13650HX, RAM 16 GB, RTX 4050/4060) - kisaran Rp 17 - 23,5 juta",
+        "Lenovo LOQ 15AHP11 (Ryzen 7-250, RAM 16 GB, SSD 512 GB, RTX 5060) - kisaran Rp 27,5 - 28,3 juta",
+        "HP Victus 15-FA2666TX (Core i5-13420H / i7, RAM 16 GB, RTX 3050/4060) - kisaran Rp 15,6 juta ke atas"
+      ]
+    }
+  },
+  "aturan": [
+    {"id": "R01", "jika": ["K01"], "maka": "M1"},
+    {"id": "R02", "jika": ["K02"], "maka": "M2"},
+    {"id": "R03", "jika": ["K03"], "maka": "M3"},
+    {"id": "R04", "jika": ["K04"], "maka": "M4"},
+    {"id": "R05", "jika": ["K05"], "maka": "M5"},
+    {"id": "R06", "jika": ["K06"], "maka": "M6"},
+    {"id": "R07", "jika": ["M1", "K07"], "maka": "S1"},
+    {"id": "R08", "jika": ["M1", "K08"], "maka": "S2"},
+    {"id": "R09", "jika": ["M2", "K08"], "maka": "S2"},
+    {"id": "R10", "jika": ["M2", "K09"], "maka": "S3"},
+    {"id": "R11", "jika": ["M3", "K08"], "maka": "S2"},
+    {"id": "R12", "jika": ["M3", "K09"], "maka": "S3"},
+    {"id": "R13", "jika": ["M4", "K09"], "maka": "S4"},
+    {"id": "R14", "jika": ["M4", "K10"], "maka": "S6"},
+    {"id": "R15", "jika": ["M5", "K09"], "maka": "S5"},
+    {"id": "R16", "jika": ["M5", "K10"], "maka": "S6"},
+    {"id": "R17", "jika": ["M6", "K09"], "maka": "S5"},
+    {"id": "R18", "jika": ["M6", "K10"], "maka": "S6"}
+  ]
+}
